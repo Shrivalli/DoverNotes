@@ -1,0 +1,14 @@
+Git-
+
+
+Version Control System - VCS
+
+
+
+Team Foundation Server - TFS - Microsoft - integration of codes
+Subversion- SVN
+
+1. Local VCS - MS office
+2. Centralized VCS - TFS, SVN
+3. Distributed VCS - Git, Github
+
